@@ -1,4 +1,4 @@
-# Compressive Single-Pixel Imaging Reproduction
+# Compressive Single-Pixel Imaging
 
 This repository reproduces the simulation portion of
 "Re-ordering of Hadamard matrix using Fourier transform and gray-level
