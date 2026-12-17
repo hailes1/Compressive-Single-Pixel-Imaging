@@ -1,0 +1,21 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "SPI: Quick simulation",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/spi/simulate.py",
+      "args": [
+        "--output-dir",
+        "${workspaceFolder}/results/debug"
+      ],
+      "cwd": "${workspaceFolder}",
+      "env": {
+        "PYTHONPATH": "${workspaceFolder}/src"
+      },
+      "console": "integratedTerminal",
+      "justMyCode": true
+    }
+  ]
+}
