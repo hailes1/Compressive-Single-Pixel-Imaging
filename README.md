@@ -1,6 +1,6 @@
 # Compressive Single-Pixel Imaging
 
-This repository reproduces the simulation portion of
+This repository shows the simulation portion of
 "Re-ordering of Hadamard matrix using Fourier transform and gray-level
 co-occurrence matrix for compressive single-pixel imaging."
 
@@ -24,24 +24,6 @@ Hadamard matrix. TV reconstruction also applies its normal system matrix-free.
 Noiseless repeats are preserved in the CSV outputs but reconstructed only
 once per condition.
 
-## Debug with VS Code
-
-Open the project folder in VS Code, select **SPI: Quick simulation** in the
-Run and Debug panel, and press **F5**. The launch configuration sets
-`PYTHONPATH` and the project working directory, and writes debug output to
-`results/debug` so it does not overwrite the regular simulation results.
-
-## Simulation results report
-
-The full-schedule metrics for the available Cameraman image are summarized in
-[`docs/simulation_results_report.pdf`](docs/simulation_results_report.pdf).
-Regenerate its figures from the full-run outputs and rebuild the PDF from the
-repository root with:
-
-```bash
-python3 scripts/generate_results_report_figures.py --results-dir results/debug
-latexmk -pdf -outdir=docs -interaction=nonstopmode docs/simulation_results_report.tex
-```
 
 ## Reproducibility caveats
 
